@@ -1,16 +1,35 @@
-## Hi there 👋
 
-<!--
-**afnanshah1050-png/afnanshah1050-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Afnan Shah 👋
 
-Here are some ideas to get you started:
+### Junior Flutter Developer | Flutter & Dart
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an aspiring Flutter Developer passionate about building mobile applications using Flutter and Dart.
+
+## 🚀 My Project
+
+### 📍 Smart Distance Tracker
+A Flutter-based Android application designed to track distance and manage journey activities.
+
+🔗 [View Project on GitHub](https://github.com/afnanshah1050-png/smart_distance_tracker)
+
+## 🛠️ Skills & Technologies
+
+- Flutter
+- Dart
+- Android Development
+- Git & GitHub
+- Visual Studio Code
+
+## 📱 Currently Working On
+
+- Improving my Flutter development skills
+- Building Android applications
+- Learning professional app development practices
+
+## 📫 Connect With Me
+
+- GitHub: [@afnanshah1050-png](https://github.com/afnanshah1050-png)
+
+---
+
+⭐ Thank you for visiting my profile!
